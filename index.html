@@ -1,0 +1,62 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Task 01 - To-Do List App</h1>
+        <p>Week 09 - DOM Manipulation &amp; Events</p>
+    </header>
+
+    <main>
+        <div class="todo-app">
+
+            <h2>My To-Do List</h2>
+            <p class="subtitle">Stay organized and productive</p>
+
+            <div class="input-group">
+                <input type="text" id="taskInput"
+                    placeholder="What needs to be done?"
+                    aria-label="New task">
+                <button id="addBtn">Add</button>
+            </div>
+
+            <div class="toolbar">
+                <div class="filters">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="active">Active</button>
+                    <button class="filter-btn" data-filter="completed">Completed</button>
+                </div>
+
+                <button id="clearCompleted">Clear Completed</button>
+            </div>
+
+            <ul id="taskList" class="task-list"></ul>
+
+            <div id="emptyMsg" class="empty-msg">
+                <span aria-hidden="true">&#9745;</span>
+                <p id="emptyText">No tasks yet. Add one above!</p>
+            </div>
+
+            <div class="task-counter">
+                <span id="tasksCount" aria-live="polite">0 tasks remaining</span>
+            </div>
+
+        </div>
+    </main>
+
+    <footer>
+        <p>Al-Aqsa University - Web Development 1</p>
+        <p>Developed by Yazan Al-Kurd</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
